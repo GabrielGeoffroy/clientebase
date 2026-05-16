@@ -75,11 +75,13 @@ clientebase/
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **[Seu Nome]**
-📧 [seu-email@email.com]
-🔗 [linkedin.com/in/seu-perfil]
+Desenvolvido por **Gabriel Geoffroy**
+📧 gabriel_geoffroy@yahoo.com.br
+🔗 www.linkedin.com/in/gabriel-geoffroy-611224204
 
-Cursando **Redes de Computadores para Internet** e **Análise e Desenvolvimento de Sistemas**
+
+
+Cursando **Redes de Computadores, Informatica para Internet e Análise e Desenvolvimento de Sistemas
 
 ---
 
