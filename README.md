@@ -3,6 +3,10 @@
 Sistema web de cadastro de clientes desenvolvido com HTML, CSS e JavaScript puro.
 Projeto criado para compor portfólio na área de Tecnologia da Informação.
 
+## 🌐 Acesse o projeto online
+
+**👉 [Clique aqui para abrir o sistema](https://gabrielgeoffroy.github.io/clientebase)**
+
 ---
 
 ## 📸 Funcionalidades
@@ -29,26 +33,15 @@ Projeto criado para compor portfólio na área de Tecnologia da Informação.
 
 ---
 
-## 🚀 Como Executar
+## 🚀 Como Executar Localmente
 
-1. Faça o download ou clone este repositório:
+1. Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/clientebase.git
+git clone https://github.com/GabrielGeoffroy/clientebase.git
 ```
+2. Abra o arquivo `index.html` no navegador.
 
-2. Abra o arquivo `index.html` no seu navegador.
-
-Não é necessário instalar nada — o projeto roda direto no navegador.
-
----
-
-## 📂 Estrutura do Projeto
-
-```
-clientebase/
-│
-└── index.html       # Aplicação completa (HTML + CSS + JS em um único arquivo)
-```
+Não é necessário instalar nada.
 
 ---
 
@@ -59,30 +52,24 @@ clientebase/
 - Validação de formulários no lado do cliente
 - Criação de máscaras de input
 - Design responsivo com CSS Grid e Media Queries
-- Organização de código JavaScript com funções separadas por responsabilidade
 
 ---
 
-## 🔮 Próximas melhorias (roadmap)
+## 🔮 Próximas melhorias
 
 - [ ] Integração com banco de dados (MySQL / SQLite)
 - [ ] Back-end em Python (Flask) ou Node.js
 - [ ] Sistema de login com autenticação
-- [ ] Exportar lista de clientes em CSV
-- [ ] Deploy online (Vercel / Netlify)
+- [ ] Exportar lista em CSV
+- [ ] Deploy com back-end (Render / Railway)
 
 ---
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **Gabriel Geoffroy**
+**Gabriel Geoffroy**
 📧 gabriel_geoffroy@yahoo.com.br
-🔗 www.linkedin.com/in/gabriel-geoffroy-611224204
+🔗 [github.com/GabrielGeoffroy](https://github.com/GabrielGeoffroy)
+📍 Barbacena, MG — Brasil
 
-
-
-Cursando **Redes de Computadores, Informatica para Internet e Análise e Desenvolvimento de Sistemas
-
----
-
-> Projeto desenvolvido como parte do portfólio pessoal. Aberto para sugestões e contribuições.
+> Cursando Redes de Computadores, Informatica para Internet e Análise e Desenvolvimento de Sistemas
